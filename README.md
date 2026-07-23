@@ -1,22 +1,20 @@
-# Video Upscaler (Real-ESRGAN)
+# Topaz-style Video AI (Colab)
 
-Free Google Colab notebook to upscale videos with Real-ESRGAN.
+Free Google Colab enhancer inspired by Topaz Video AI.
 
-## Open in Colab
+## Open
 
 https://colab.research.google.com/github/5656wwed/video-upscaler/blob/main/Video_Upscaler_Colab.ipynb
 
-## How to use
+## Presets
 
-1. Runtime → Change runtime type → **GPU (T4)**
-2. Run **1. SETUP**
-3. Run **2. UPSCALE** → upload video → download result
+- Proteus-like — best all-round
+- Gaia-like — strong denoise
+- Artemis-like — extra sharp
+- Chronos-like — smooth motion (RIFE)
+- Apollo-like — slow-mo 2x / 4x
+- Anime — cartoons
 
-## Models (public GitHub weights)
+## Stack
 
-- Anime video (fast)
-- Real-ESRGAN x4 / x2
-- Anime 6B
-- General x4 (with denoise)
-
-No locked Google Drive files.
+Real-ESRGAN + Practical-RIFE + ffmpeg polish
